@@ -1,0 +1,6 @@
+{
+  "name": "Bayline",
+  "description": "Live 3D auto repair shop operations dashboard with real-time bay telemetry, animated vehicle lifts, technician dispatch, parts inventory, and work order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
