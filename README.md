@@ -4,6 +4,8 @@ Bayline turns a flat yard spreadsheet into an interactive 3D view of your cargo 
 
 **Live:** https://bayline.it247pro.com
 
+![Bayline 3D cargo yard](docs/bayline.png)
+
 ## Features
 - Interactive 3D yard visualization
 - Container and cargo slot overview
